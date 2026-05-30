@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base { body { @apply bg-gray-950 text-gray-100; } }
+
+@layer components {
+  .btn { @apply inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-sm font-medium transition-all border border-gray-700 bg-gray-800 text-gray-300 hover:bg-gray-700 cursor-pointer; }
+  .btn-primary { @apply bg-primary-500 text-gray-900 border-primary-500 hover:bg-primary-600 font-semibold; }
+  .btn-danger { @apply bg-red-600 text-white border-red-600 hover:bg-red-700; }
+  .card { @apply bg-gray-900 rounded-xl border border-gray-800 p-5; }
+  .input { @apply w-full px-3 py-2 text-sm border border-gray-700 rounded-lg bg-gray-800 text-gray-100 focus:outline-none focus:ring-2 focus:ring-primary-500 placeholder-gray-600; }
+  .label { @apply block text-xs font-medium text-gray-400 mb-1; }
+  .badge { @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium; }
+  .badge-green { @apply bg-green-900/60 text-green-400 border border-green-800; }
+  .badge-yellow { @apply bg-yellow-900/60 text-yellow-400 border border-yellow-800; }
+  .badge-red { @apply bg-red-900/60 text-red-400 border border-red-800; }
+  .badge-blue { @apply bg-blue-900/60 text-blue-400 border border-blue-800; }
+  .badge-gray { @apply bg-gray-800 text-gray-500 border border-gray-700; }
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #030712; }
+::-webkit-scrollbar-thumb { background: #374151; border-radius: 2px; }
+
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+.spin-slow { animation: spin-slow 2s linear infinite; }
